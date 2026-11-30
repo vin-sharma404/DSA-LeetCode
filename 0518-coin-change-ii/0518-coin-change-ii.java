@@ -1,5 +1,6 @@
 class Solution {
     public int change(int amount, int[] coins) {
+        //Memoization 
         int n= coins.length;
         int[][] dp= new int[n][amount+1];
         for(int i=0;i<n;i++){
@@ -26,7 +27,7 @@ class Solution {
         }
         int noPick = recur(amount,coins,idx-1,dp);
 
-        dp[idx][amount]= (pick + noPick);
+        dp[idx][amount]= pick + noPick;
         return dp[idx][amount];
     }
 }
