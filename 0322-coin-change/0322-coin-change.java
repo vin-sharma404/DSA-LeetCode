@@ -1,5 +1,6 @@
 class Solution {
     public int coinChange(int[] coins, int amount) {
+        //Memoization(TOP-DOWN)
         int n= coins.length;
         int[][] dp= new int[n][amount+1];
         for(int i=0;i<n;i++){
