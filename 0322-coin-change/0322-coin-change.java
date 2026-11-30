@@ -17,6 +17,7 @@ class Solution {
                 dp[idx][amount]= amount/coins[idx];
                 return amount/coins[idx];
             }
+            dp[idx][amount]= (int)1e9;
             return (int)1e9;
         }
         if(dp[idx][amount] != -1){
