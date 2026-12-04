@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/1108-defanging-an-ip-address) |
+| [1143-longest-common-subsequence](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1392-longest-happy-prefix](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/1392-longest-happy-prefix) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0518-coin-change-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0877-stone-game) |
+| [1143-longest-common-subsequence](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/1143-longest-common-subsequence) |
 ## Game Theory
 |  |
 | ------- |
@@ -769,4 +771,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0518-coin-change-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
