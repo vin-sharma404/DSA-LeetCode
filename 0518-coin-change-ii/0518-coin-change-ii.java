@@ -10,6 +10,11 @@ class Solution {
         return ans;
     }
     public int recur(int amount, int[] coins, int idx, int[][] dp){
+
+        if(amount == 0){
+            return 1;
+        }
+
         if(idx==0){
             if(amount%coins[idx]==0){
                 dp[idx][amount]= 1;
