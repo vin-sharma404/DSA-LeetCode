@@ -22,7 +22,8 @@ class Solution {
             return dp[i][j];
         }
         if(s.charAt(i-1)== rev.charAt(j-1)){
-            return 1+ memo(i-1,j-1,s,rev,dp);
+            dp[i][j]= 1+ memo(i-1,j-1,s,rev,dp);
+            return dp[i][j];
         }
         else{
             int case1= memo(i-1,j,s,rev,dp);
