@@ -1,7 +1,7 @@
 class Solution {
     public int longestPalindromeSubseq(String s) {
-        StringBuilder rev = new StringBuilder(s);
-        return longestCommonSubsequence(s,rev.reverse().toString());
+        String rev = new StringBuilder(s).reverse().toString();
+        return longestCommonSubsequence(s,rev);
 
     }
     public int longestCommonSubsequence(String s, String rev){
