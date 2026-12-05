@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0443-string-compression) |
 | [0459-repeated-substring-pattern](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0459-repeated-substring-pattern) |
+| [0516-longest-palindromic-subsequence](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0516-longest-palindromic-subsequence) |
 | [0844-backspace-string-compare](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0509-fibonacci-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0518-coin-change-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/vin-sharma404/DSA-LeetCode-/tree/master/0877-stone-game) |
