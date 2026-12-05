@@ -4,15 +4,15 @@ class Solution {
         for(int i=0;i<=m;i++){
             Arrays.fill(dp[i],-1);
         }
-        return recur(m-1,n-1,dp);
+        return recur(m,n,dp);
     }
     public int recur(int m, int n, int[][] dp){
-        if(m==0 && n==0){
+        if(m==1 && n==1){
             dp[m][n]=1;
             return 1;
         }
-        if(m<0 || n<0){
-            // dp[m][n]=0;
+        if(m==0 || n==0){
+            dp[m][n]=0;
             return 0;
         }
         if(dp[m][n]!=-1){
