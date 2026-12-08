@@ -13,18 +13,18 @@ class Solution {
             dp[i][j] = 0;
             return 0;
         }
-        if(dp[i][j]!=-1){
-            return dp[i][j];
-        }
+        
         if(text1.charAt(i-1) == text2.charAt(j-1)){
             dp[i][j] = 1 + lcs(i-1,j-1,text1,text2,dp);
             return dp[i][j];
         }
-        else{
+        if(dp[i][j]!=-1){
+            return dp[i][j];
+        }
             int case1 = lcs(i-1,j,text1,text2,dp);
             int case2 = lcs(i,j-1,text1,text2,dp);
             dp[i][j] = Math.max(case1, case2);
             return dp[i][j];
-        }
+        
     }
 }
