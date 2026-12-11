@@ -1,23 +1,22 @@
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
         List<List<Integer>> res = new ArrayList<>();
-        List<Integer> current= new ArrayList<>();
-        subsequences(0,nums,current,res);
+        List<Integer> curr =  new ArrayList<>();
+        backtrack(0,nums,curr,res);
         return res;
     }
-    public void subsequences(int index, int[] nums, List<Integer> current, List<List<Integer>> res ){
-        //base case
-        if(index==nums.length){
-            res.add(new ArrayList<>(current));
+    public void backtrack(int idx, int[] nums, List<Integer> curr, List<List<Integer>> res){
+        if(idx==nums.length){
+            res.add(new ArrayList<>(curr));
             return;
         }
-        //include
-        current.add(nums[index]);
         //pick
-        subsequences(index+1,nums,current,res);
+        curr.add(nums[idx]);
+        backtrack(idx+1,nums,curr,res);
         //remove
-        current.remove(current.size()-1);
-        //no pick
-        subsequences(index+1,nums,current,res);
+        curr.remove(curr.size()-1);
+        //nopick
+        backtrack(idx+1,nums,curr,res);
+
     }
 }
