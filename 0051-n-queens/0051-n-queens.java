@@ -11,9 +11,14 @@ class Solution {
     public void backtrack(int col, List<List<String>> res, char[][] board ){
         int n=board.length;
         if(col==n){
-            constructRes(board,res);
+            List<String> curr = new ArrayList<>();
+            for(int i = 0; i < n; i++){
+                curr.add(new String(board[i]));
+            }   
+            res.add(curr);
             return;
         }
+        
         for(int row=0;row<n;row++){
             if(isSafe(board,row,col)){
                 board[row][col]='Q';
@@ -47,12 +52,5 @@ class Solution {
         return true;
     }
 
-    private void constructRes(char[][] board, List<List<String>> res){
-        List<String> curr = new ArrayList<>();
-        for(int i=0;i<board.length;i++){
-            String row= new String(board[i]);
-            curr.add(row);
-        }
-        res.add(curr);
-    }
+    
 }
