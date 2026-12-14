@@ -20,7 +20,7 @@ class Solution {
             char digit=(char)(d+'0');
             if(isPlacementPossible(digit,board,row,col)){
                 board[row][col]=digit;
-                if(backtrack(board,row,col+1)){
+                if(backtrack(board,row,col)){
                     return true;
                 }
                 board[row][col]='.';
