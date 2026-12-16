@@ -4,11 +4,11 @@ class Solution {
         int count = 0;
         int lastFinish = intervals[0][1];
         for(int i = 1; i < intervals.length; i++){
-            if(intervals[i][0] < lastFinish){
-                count++;
+            if(intervals[i][0] >= lastFinish){
+                lastFinish = intervals[i][1];
             }
             else{
-            lastFinish = intervals[i][1];
+            count++;
             }
         }
         return count;
