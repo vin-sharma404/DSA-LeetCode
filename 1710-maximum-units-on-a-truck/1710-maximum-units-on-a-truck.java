@@ -9,9 +9,6 @@ class Solution {
             }
             else{
                 units+=boxTypes[i][1]*truckSize;
-                truckSize=0;
-            }
-            if(truckSize==0){
                 break;
             }
         }
