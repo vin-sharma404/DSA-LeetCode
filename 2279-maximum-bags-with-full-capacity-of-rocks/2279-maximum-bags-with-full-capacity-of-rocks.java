@@ -16,9 +16,7 @@ class Solution {
                 additionalRocks -= arr[i];
                 bags++;
             }
-            else{
-                break;
-            }
+            
         }
 
         return bags;
