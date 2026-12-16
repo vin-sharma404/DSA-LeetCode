@@ -8,7 +8,7 @@ class Solution {
                 lastFinish = intervals[i][1];
             }
             else{
-            count++;
+                count++;
             }
         }
         return count;
